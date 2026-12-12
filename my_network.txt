@@ -1,0 +1,36 @@
+PERSON Nova Maps distant stars
+PERSON Orion Builds navigation tools
+PERSON Lyra Studies moon rocks
+PERSON Atlas Repairs spacecraft
+PERSON Vega Tracks comets
+PERSON Mira Designs space suits
+PERSON Sol Runs the observatory
+PERSON Luna Photographs galaxies
+PERSON Echo Records radio signals
+PERSON Astra Pilots supply ships
+PERSON Flint Grows rare herbs
+PERSON Wren Studies forest birds
+PERSON Sage Keeps the seed library
+PERSON Fern Designs gardens
+PERSON Reed Tests soil samples
+PERSON Iris Paints botanical art
+PERSON Cove Builds greenhouses
+
+FRIENDS Nova Orion
+FRIENDS Nova Lyra
+FRIENDS Orion Atlas
+FRIENDS Lyra Atlas
+FRIENDS Atlas Vega
+FRIENDS Vega Mira
+FRIENDS Mira Sol
+FRIENDS Sol Luna
+FRIENDS Luna Echo
+FRIENDS Echo Astra
+FRIENDS Flint Wren
+FRIENDS Wren Sage
+FRIENDS Sage Fern
+FRIENDS Fern Reed
+FRIENDS Reed Iris
+FRIENDS Iris Cove
+FRIENDS Cove Flint
+FRIENDS Wren Fern
